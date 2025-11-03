@@ -16,7 +16,7 @@ async function sendData(data) {
 
         let data = await response.json();
         let data_set = data.recommendations.by_waste;
-        // console.log(data);
+        console.log(data);
         // console.log(data_set);
 
         form.classList.toggle('loading');
