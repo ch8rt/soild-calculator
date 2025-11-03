@@ -1,0 +1,45 @@
+label,
+button,
+h4,
+a:has(svg) {
+    display: flex;
+    gap: var(--space-md);
+
+    svg {
+        width: 1em;
+        stroke: var(--color-dark);
+    }
+}
+
+button,
+a:has(svg) {
+    justify-content: center;
+
+    svg {
+        stroke: var(--color-light);
+        transition: var(--transition);
+    }
+
+    &:hover {
+        svg {
+            stroke-width: 3;
+            transform: scale(1.2);
+        }
+    }
+}
+
+svg:has(+ h1) {
+    --width: 4rem;
+    
+    position: relative;
+    display: block;
+    width: var(--width); height: var(--width);
+    background-color: var(--color-mid);
+    border-radius: 50%;
+    margin-inline: auto;
+
+    & > * {
+        transform-origin: 50%;
+        transform: scale(.5);
+    }
+}

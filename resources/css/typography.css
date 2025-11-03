@@ -1,0 +1,28 @@
+:root {
+    font-size: 16px;
+}
+
+body {
+    font-family: sans-serif;
+    font-size: 1rem;
+    line-height: 1.66;
+    color: var(--color-copy);
+    font-weight: 500;
+}
+
+h1,
+p {
+    text-align: center;
+    text-wrap: balance;
+}
+
+h1,
+h4,
+label {
+    color: var(--color-dark);
+}
+
+h1 {
+    font-size: 1.4rem;
+    margin-block-start: var(--space-sm);
+}

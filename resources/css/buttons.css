@@ -1,0 +1,19 @@
+a:has(svg),
+button {
+    background-color: var(--color-dark);
+    color: var(--color-light);
+    text-align: center;
+    padding: var(--padding-even);
+    border-radius: var(--border-radius);
+    margin-block: var(--space-lg) var(--space-md);
+    cursor: pointer;
+    transition: var(--transition);
+
+    &:not(:last-child) {
+        margin-block: var(--space-lg);
+    }
+
+    &:hover {
+        background-color: color-mix(in hsl, var(--color-dark), pink 20%);
+    }
+}

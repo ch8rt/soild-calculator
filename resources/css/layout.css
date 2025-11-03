@@ -1,0 +1,12 @@
+body {
+    display: flex;
+    align-content: center;
+    min-height: 100vh;
+    background-color: var(--color-mid);
+}
+
+form {
+    
+    max-width: 70ch;
+    margin: auto;
+}

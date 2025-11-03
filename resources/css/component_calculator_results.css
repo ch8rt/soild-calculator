@@ -1,0 +1,49 @@
+form div {
+    display: none;
+    background-color: var(--color-mid);
+    padding: var(--padding-even);
+
+    .calculated & {
+        display: block;
+    }
+
+    form:not(.loading) & {
+        animation-name: enter;
+        animation-duration: .3s;
+    }
+
+    ul {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: var(--space);
+        margin-block-start: var(--space);
+    }
+
+    li {
+        color: var(--color-copy);
+        span {
+            display: block;
+            color: var(--color-dark);
+        }
+
+        &:nth-child(1),
+        &:nth-child(2) {
+            display: none;
+        }
+    }
+}
+
+@keyframes enter {
+    0% {
+        transform: scale(1);
+    }
+
+    80% {
+        display: block;
+        transform: scale(1.2);
+    }
+
+    80% {
+        transform: scale(1);
+    }
+}
